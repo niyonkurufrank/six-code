@@ -7,10 +7,26 @@
     <link rel="stylesheet" href="../CSS/landingpage.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <section id="homepage">
-        <marquee behavior="" direction="left">welcome to my web page portfolio</marquee>
+       <header id="header-container">
+        <div id="logo">
+
+            <img id="logo-photo" src="../images/logo-2.png" alt="Logo">
+        </div>
+        <div id="menu-container">
+            <span id="home-menu">Home</span>
+            <span id="about-menu">About</span>
+            <span id="skills">Skills</span>
+            <span id="blogs">Blogs</span>
+            <span id="contact-menu">Contact</span>
+        </div>
+        <div id="hire-me-container">
+            <button id="hire-me-button">Hire Me</button>
+        </div>
+    </header>
         <div id="first-content">
             <div id="text-container">
                 <h3 id="hello">Hello i'm</h3>
@@ -84,71 +100,297 @@
             </div>
         </div>
         <div>
-                        <div style="display: flex; flex-direction: column; gap: 30px; color: white;">
-                            <div id="location" style="display: flex; gap: 20px;">
-                                <div>
-                                    <span style="color: #FF9E02; background: transparent; padding: 2px; border: 1px solid #FF9E02; border-radius: 50%;">
-                                        <i style="margin-top: 20px;" class="fa-solid fa-location-dot"></i>
-                                    </span>
-                                </div>
-                                <div>
-                                    <h1>Location</h1>
-                                    <p>Rwanda , Kigali</p>
-                                </div>
-                                
-                            </div>
-                            <div id="education" style="display: flex; gap: 20px;">
-                                <div>
-                                    <span style="color: #FF9E02; background: transparent; padding: 2px; border: 1px solid #FF9E02; border-radius: 50%;">
-                                        <i style="margin-top: 20px;" class="fa-solid fa-graduation-cap"></i>
-                                    </span>
-                                </div>
-                            
-                                <div>
-                                    <h1>Education</h1>
-                                    <p>Rwanda , Kigali</p>
-                                </div>
-                            </div>
-                            <div id="experiance" style="display: flex; gap: 20px;">
-                                <div>
-                                    <span style="color: #FF9E02; background: transparent; padding: 2px; border: 1px solid #FF9E02; border-radius: 50%;">
-                                    <i style="margin-top: 20px;" class="fa-solid fa-briefcase"></i>
-                                </span>
-                                </div>
-                                
-                                <div>
-                                    <h1>Experiance</h1>
-                                    <p>Rwanda , Kigali</p>
-                                </div>
-                            </div>
-                        </div>
+            <div style="display: flex; flex-direction: column; gap: 30px; color: white;">
+                <div id="location" style="display: flex; gap: 20px;">
+                    <div>
+                        <span style="color: #FF9E02; background: transparent; padding: 2px; border: 1px solid #FF9E02; border-radius: 50%;">
+                            <i style="margin-top: 20px;" class="fa-solid fa-location-dot"></i>
+                        </span>
                     </div>
-                    <div id="journey" style="color: white;">
-                        <h1 style="font-size: 29px;">My journey</h1>
-                        <div style="display: flex; gap: 2%;">
-                            <img src="../images/journey.png" alt=".">
-                            <div>
-                                <h1>2026   Started learning HTML & CSS</h1>
-                                <h1>2026   Built my first real project</h1>
-                                <h1>2026   Explored JavaScript and modern frameworks</h1>
-                                <h1>2026   Focused on building real-world projects</h1>
-                            </div>
-                        </div>
+                    <div>
+                        <h1>Location</h1>
+                    <p>Rwanda , Kigali</p>
+                        </div>                                
+                </div>
+                <div id="education" style="display: flex; gap: 20px;">
+                    <div>
+                        <span style="color: #FF9E02; background: transparent; padding: 2px; border: 1px solid #FF9E02; border-radius: 50%;">
+                            <i style="margin-top: 20px;" class="fa-solid fa-graduation-cap"></i>
+                        </span>
                     </div>
-                    <div id="goal" style="background: transparent; border: 3px solid #FF9E02; border-radius: 20px; color: white;">
-                        <div>
-                            <div>
-                                <span style="font-size: 20px; color: #FF9E02;"><i class="ri-target-fill"></i></span>
-                            </div>
-                            <h1>My goal</h1>
-                            <p>To become a skilled full-stack developer and work on meaningful project</p>
-                        </div>
+                    <div>
+                        <h1>Education</h1>
+                        <p>Rwanda , Kigali</p>
+                    </div>
+                </div>
+                <div id="experiance" style="display: flex; gap: 20px;">
+                    <div>
+                        <span style="color: #FF9E02; background: transparent; padding: 2px; border: 1px solid #FF9E02; border-radius: 50%;">
+                            <i style="margin-top: 20px;" class="fa-solid fa-briefcase"></i>
+                        </span>
+                    </div>
+                    <div>
+                        <h1>Experiance</h1>
+                        <p>Rwanda , Kigali</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="journey" style="color: white; margin-bottom: 10vh;">
+            <h1 style="font-size: 29px;">My journey</h1>
+            <div style="display: flex; gap: 2%;">
+                <img src="../images/journey.png" alt=".">
+                <div>
+                    <h2>2026   Started learning HTML & CSS</h2>
+                    <h2>2026   Built my first real project</h2>
+                    <h2>2026   Explored JavaScript and modern frameworks</h2>
+                    <h2>2026   Focused on building real-world projects</h2>
+                </div>
+            </div>
+        </div>
+        <div class="goal-card">
+        <div class="goal-icon">
+            <i class="fa-solid fa-bullseye"></i>
+        </div>
 
-                    </div>
+        <div class="goal-content">
+            <h3>My goal</h3>
+            <p>
+            To become a skilled full-stack developer<br />
+            and work on meaningful project
+            </p>
+        </div>
+        </div>
     </section>
-    <section id=skillspage></section>
-    <section id=blogpage></section>
-    <section id=contactpage></section>
+    <section id=skillspage style="margin: 0 10% 10% 10%; color: white;">
+        <h1>My Skills</h1>
+            <p>Technology and tools I work with</p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-figma figma"></i>
+                    <h4>figma</h4>
+                    <p>ui/ux disign</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5 html"></i>
+                    <h4>HTML</h4>
+                    <p>makeup language</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt css"></i>
+                    <h4>CSS</h4>
+                    <p>Styling language</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-js js"></i>
+                    <h4>JavaScript</h4>
+                    <p>Interactivity</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-react react"></i>
+                    <h4>React</h4>
+                    <p>Frontend<br>Framework</p>
+                </div>
+                <div class="skill-card">
+                    <i class="ri-tailwind-css-line"></i>
+                    <h4>Tailwind css</h4>
+                    <p>Utility<br>Framework</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-linux linux"></i>
+                    <h4>Linux</h4>
+                    <p>Operating<br>System</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-github github"></i>
+                    <h4>Github</h4>
+                    <p>Version Control</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-code vscode"></i>
+                    <h4>VS CODE</h4>
+                    <p>Code Editor</p>
+                </div>
+                <div class="skill-card">
+                    <span class="app-icon photoshop">Ps</span>
+                    <h4>Photoshop</h4>
+                    <p>Design Tool</p>
+                </div>
+                <div class="skill-card">
+                    <span class="app-icon illustrator">Ai</span>
+                    <h4>Illustrator</h4>
+                    <p>Design Tool</p>
+                </div>
+                <div class="skill-card">
+                    <span class="app-icon webflow">W</span>
+                    <h4>Webflow</h4>
+                    <p>Website Builder</p>
+                </div>
+
+            </div>
+    </section>
+    <section class="blog-section" id="blog" style="margin: 0 10% 10% 10%;">
+
+  <h2>My blog</h2>
+  <p class="section-subtitle">
+    Articles, tutorials and technical insights
+  </p>
+
+  <div class="blog-grid">
+
+    <div class="blog-card">
+      <img src="images/blog1.jpg" alt="Coding">
+      <div class="blog-info">
+        <span>Web Development</span>
+        <span>HTML & CSS</span>
+        <h3>Getting Started with HTML & CSS</h3>
+        <p>Learn the basics of web development and build your first website.</p>
+        <div class="blog-bottom">
+          <small>May 10, 2025</small>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="images/blog2.jpg" alt="JavaScript">
+      <div class="blog-info">
+        <span>JavaScript</span>
+        <span>Beginner</span>
+        <h3>JavaScript Tips for Beginners</h3>
+        <p>Useful tips to make your coding journey easier and better.</p>
+        <div class="blog-bottom">
+          <small>May 10, 2025</small>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="images/blog3.jpg" alt="UI Design">
+      <div class="blog-info">
+        <span>UI/UX Design</span>
+        <span>Design</span>
+        <h3>Build Better UI Designs</h3>
+        <p>Discover the secrets to creating modern and attractive designs.</p>
+        <div class="blog-bottom">
+          <small>May 10, 2025</small>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="images/blog4.jpg" alt="Webflow">
+      <div class="blog-info">
+        <span>Webflow</span>
+        <span>No Code</span>
+        <h3>Web Tools for Web Developers</h3>
+        <p>The tools that will help you improve productivity as a developer.</p>
+        <div class="blog-bottom">
+          <small>May 10, 2025</small>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<div class="subscribe-box" style="margin: 0 10% 10% 10%;">
+
+  <div class="subscribe-title">
+    <i class="fa-regular fa-envelope"></i>
+    <div>
+      <h3>Subscribe to My Blog</h3>
+      <p>Get notified when I publish new articles.</p>
+    </div>
+  </div>
+
+  <form class="subscribe-form">
+    <input type="email" placeholder="Your email address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+
+</div>
+    </section>
+    <section class="contact-section" id="contact" style="margin: 0 10% 10% 10%;">
+        <div class="contact-info">
+
+    <h2>get in touch</h2>
+    <h4>I'd like to hear from you!</h4>
+
+    <p class="contact-description">
+      If you have any questions or need any help,
+      feel free to reach out and contact me.
+    </p>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-envelope"></i>
+      <div>
+        <h5>Email</h5>
+        <p>yourname@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-phone"></i>
+      <div>
+        <h5>Phone and WhatsApp</h5>
+        <p>+250 798 729 508</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <div>
+        <h5>Location</h5>
+        <p>Kigali, Rwanda</p>
+      </div>
+    </div>
+
+    <h4 class="follow-title">Follow Me</h4>
+
+    <div class="social-links">
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+    </div>
+
+  </div>
+
+
+  <div class="contact-form-box">
+
+    <h3>Send Me a Message</h3>
+    <p>Feel free to contact me anytime</p>
+
+    <form class="contact-form">
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" placeholder="yourname@gmail.com" required>
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" placeholder="Your Subject">
+
+      <label for="message">Your Message</label>
+      <textarea id="message" placeholder="Your message..." required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+  </div>
+
+</section>
+<footer class="footer">
+  <h1>Thanks for visiting my portfolio</h1>
+  <p style="font-size: 25px;">I am always open to new opportunities and collaborations</p>
+</footer>
+    </section>
 
 </body>
 </html>
