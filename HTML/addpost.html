@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create New Post</title>
+  <link rel="stylesheet" href="../CSS/newpost.css" />
+</head>
+<body style="display:flex; align-items:center; justify-content:center; background:gray;">
+
+  <div style="background: yellowgreen; border-radius: 30px; padding: 40px;">
+      <h1>Create New Post</h1>
+
+    <form id="postForm" style="display:flex; flex-direction: column; gap:10px">
+      <label>Post Title</label>
+      <input type="text" id="title" placeholder="name" required>
+
+      <label>Category</label>
+      <select id="category" required>
+        <option value="">Choose category</option>
+        <option value="Technology">Technology</option>
+        <option value="Education">Education</option>
+        <option value="Programming">Programming</option>
+      </select>
+
+      <label>Content</label>
+      <textarea id="content" required></textarea>
+
+      <label>Status</label>
+      <select id="status">
+        <option value="Draft">Draft</option>
+        <option value="Published">Published</option>
+      </select>
+
+      <button type="submit" style="background: yellow; padding: 10px; border-radius: 15px; border: none;">Save Post</button>
+    </form>
+  </div>
+
+  <script src="../javascript/post.js"></script>
+</body>
+</html>

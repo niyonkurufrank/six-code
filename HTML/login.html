@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <link rel="stylesheet" href="../CSS/login-register.css">
+</head>
+<body>
+    <div class="auth-container">
+        <section class="auth-section">
+            <p class="page-label">login page</p>
+
+            <div class="auth-background">
+            <form class="auth-card" id="loginForm">
+
+                <h3>Login</h3>
+
+                <div class="input-box">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="loginUsername"
+                    placeholder="usernames" required>
+                </div>
+
+                <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="loginPassword"
+                    placeholder="password" required>
+                </div>
+
+                <div class="remember">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+                </div>
+
+                <button type="submit">Login</button>
+
+                <a href="#" class="forgot">Forgot Password</a>
+
+                <p class="switch-text">
+                Don't have account?
+                <a href="../HTML/register.html">Sign up now</a>
+                </p>
+
+                <p class="message" id="loginMessage"></p>
+
+            </form>
+            </div>
+        </section>
+    </div>
+    <script src="../javascript/login.js"></script>
+</body>
+</html>

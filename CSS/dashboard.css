@@ -150,9 +150,6 @@ body {
   font-size: 23px;
 }
 
-
-/* STATISTICS CARDS */
-
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -213,16 +210,12 @@ body {
 }
 
 
-/* BOTTOM CONTENT */
 
 .dashboard-bottom {
   display: grid;
   grid-template-columns: 1.7fr 1.1fr;
   gap: 12px;
 }
-
-
-/* RECENT POSTS */
 
 .recent-posts,
 .quick-actions {
@@ -296,9 +289,6 @@ body {
   cursor: pointer;
 }
 
-
-/* QUICK ACTIONS */
-
 .quick-actions {
   padding: 18px 20px;
 }
@@ -352,8 +342,45 @@ body {
   color: white;
 }
 
+/* Posts records */
+.post-row {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr 1fr 1fr;
+  align-items: center;
+  text-align: center;
+  padding: 15px 8px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  gap: 5px;
+}
 
-/* RESPONSIVE DESIGN */
+.post-row span {
+  overflow-wrap: anywhere;
+}
+
+.post-row button {
+  background: #17177f;
+  color: white;
+  border: none;
+  padding: 7px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.post-row button:hover {
+  background: #ff9800;
+}
+
+.post-row {
+  font-size: 10px;
+  padding: 12px 3px;
+  gap: 3px;
+}
+
+.post-row button {
+  font-size: 9px;
+  padding: 5px;
+}
 
 @media (max-width: 900px) {
 

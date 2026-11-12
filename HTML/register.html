@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register page</title>
+    <link rel="stylesheet" href="../CSS/login-register.css">
+</head>
+<body>
+    <div class="auth-container">
+        <section class="auth-section" id="register">
+            <p class="page-label">register page</p>
+
+            <div class="auth-background">
+            <form class="auth-card register-card" id="registerForm">
+
+                <h3>Sign up</h3>
+
+                <input type="text" id="firstName"
+                placeholder="first name" required>
+
+                <input type="text" id="lastName"
+                placeholder="last name" required>
+
+                <div class="input-box">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="registerUsername"
+                    placeholder="usernames" required>
+                </div>
+
+                <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="registerPassword"
+                    placeholder="password" required>
+                </div>
+
+                <button type="submit">Sign up</button>
+
+                <p class="switch-text">
+                already have account?
+                <a href="../HTML/login.html">Login</a>
+                </p>
+
+                <p class="message" id="registerMessage"></p>
+
+            </form>
+            </div>
+        </section>
+    </div>
+    <script src="../javascript/register.js"></script>
+</body>
+</html>
