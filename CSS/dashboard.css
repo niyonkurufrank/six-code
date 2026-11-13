@@ -241,7 +241,7 @@ body {
 }
 
 .section-heading a {
-  color: #0228fc;
+  color: #0602fc;
   text-decoration: none;
   font-size: 16px;
   font-weight: bold;
@@ -250,7 +250,7 @@ body {
 .table-heading {
   display: grid;
   grid-template-columns: 1fr 1.3fr 1fr 1fr 1fr;
-  background: #947242;
+  background: #94724265;
   border-radius: 30px;
   padding: 13px 8px;
   text-align: center;
@@ -268,7 +268,7 @@ body {
   font-size: 65px;
   padding: 12px;
   background: #ffebcd;
-  color: #222;
+  color: white;
   margin-bottom: 20px;
 }
 
@@ -302,7 +302,7 @@ body {
 }
 
 .action-card {
-  background: #b5b5ff;
+  background: #947242;
   color: #080808;
   text-decoration: none;
   display: flex;
@@ -315,7 +315,7 @@ body {
 
 .action-card > i {
   font-size: 30px;
-  color: #f38f0d;
+  color: white;
 }
 
 .action-card div {
@@ -325,27 +325,22 @@ body {
 .action-card h3 {
   font-size: 17px;
   margin-bottom: 5px;
+  color: white;
 }
 
 .action-card p {
   font-size: 12px;
-}
-
-.action-card > span {
-  font-size: 22px;
-  font-weight: bold;
+  color: white;
 }
 
 .primary-action {
-  background: #17177f;
+  background: #f77903;
   color: white;
 }
 
 .primary-action > i {
   color: white;
 }
-
-/* Posts records */
 .post-row {
   display: grid;
   grid-template-columns: 1fr 1.3fr 1fr 1fr 1fr;

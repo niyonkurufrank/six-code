@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add blog</title>
+    <link rel="stylesheet" href="../CSS/addblog.css">
+</head>
+<body>
+    <div>
+        <div>
+
+            <form id="postForm">
+
+                
+                <div  class="form-group">
+                    <label>Blog Image</label>
+
+                    <input type="file" id="imageFile" accept="image/*">
+
+                    <label>Or paste Image URL</label>
+                    <input type="url" id="imageURL"
+                        placeholder="https://example.com/image.jpg">
+
+                    <img id="imagePreview" alt="Image Preview"
+                        style="display:none; width:100%; max-height:250px;
+                        object-fit:cover; border-radius:12px; margin-top:10px;">
+                </div>
+
+
+                <div class="form-group">
+                    <label>Category</label>
+                    <input type="text" id="category"
+                    placeholder="e.g. Web Development" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Tag</label>
+                    <input type="text" id="tag"
+                    placeholder="e.g. HTML & CSS" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Blog Title</label>
+                    <input type="text" id="title"
+                    placeholder="Enter blog title" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="description"
+                    placeholder="Write a short description" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Full Content</label>
+                    <textarea id="content"
+                    placeholder="Write your full blog here..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Status</label>
+                    <select id="status">
+                        <option value="Draft">Draft</option>
+                        <option value="Published">Published</option>
+                    </select>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit">Save Blog</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</body>
+</html>

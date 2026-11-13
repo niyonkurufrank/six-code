@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #454141;
+    color: white;
+    padding: 40px 10%;
+}
+
+.blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.blog-header h1 {
+    color: #ff9e02;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.blog-header p {
+    color: #ddd;
+}
+
+.back-btn {
+    color: white;
+    background: #ff9e02;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
+
+.form-container {
+    background: #514c4c;
+    border: 1px solid #ff9e02;
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: #ff9e02;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #777;
+    border-radius: 10px;
+    background: #454141;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.form-group textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ff9e02;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.form-buttons button,
+.cancel-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.form-buttons button {
+    background: #ff9e02;
+    color: white;
+}
+
+.cancel-btn {
+    background: #777;
+    color: white;
+}
+
+.form-group input[type="file"] {
+    background: #454141;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ff9e02;
+    border-radius: 10px;
+}
+
+#imagePreview {
+    border: 2px solid #ff9e02;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    .blog-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+}
