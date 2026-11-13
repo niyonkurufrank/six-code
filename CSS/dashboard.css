@@ -7,14 +7,12 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: #d8d8d8;
   color: #080808;
 }
 
 .dashboard-page {
   width: 100%;
   min-height: 100vh;
-  background: #d8d8d8;
 }
 .top-nav {
   height: 120px;
@@ -77,7 +75,7 @@ body {
 }
 
 .sidebar-menu a.active {
-  background: #17177f;
+  background: #f88d02;
 }
 .admin-profile {
   background: #79613d;
@@ -89,6 +87,7 @@ body {
 .profile-info {
   display: flex;
   align-items: center;
+  border-radius: 25px;
   gap: 20px;
 }
 
@@ -127,7 +126,7 @@ body {
   min-width: 0;
 }
 .dashboard-header {
-  background: #ff9800;
+  background: #d1810a;
   border-radius: 25px;
   min-height: 130px;
   display: flex;
@@ -185,29 +184,32 @@ body {
 }
 
 .total {
-  background: #bfc0fa;
-  color: #151580;
+  background: #80500b;
+  border-radius: 30px;
+  color: white;
 }
 
 .published {
-  background: #e1f9e7;
-  color: #00ce30;
+  background: #80500b;
+  border-radius: 30px;
+  color: white;
 }
 
 .drafts {
-  background: #ffebd0;
-  color: #ff9800;
+  background: #80500b;
+  border-radius: 30px;
+  color: white;
 }
 
 .categories {
-  background: #f4baf4;
-  color: #e000d7;
+  background: #80500b;
+  border-radius: 30px;
+  color: white;
 }
 
 .stat-card p,
 .stat-card span {
-  color: black;
-}
+  color: white}
 
 
 
@@ -219,7 +221,8 @@ body {
 
 .recent-posts,
 .quick-actions {
-  background: #fff7ed;
+  background: #7a4802;
+  color: white;
   border-radius: 40px;
   padding: 18px;
   min-height: 480px;
@@ -238,7 +241,7 @@ body {
 }
 
 .section-heading a {
-  color: #17177f;
+  color: #0228fc;
   text-decoration: none;
   font-size: 16px;
   font-weight: bold;
@@ -247,7 +250,7 @@ body {
 .table-heading {
   display: grid;
   grid-template-columns: 1fr 1.3fr 1fr 1fr 1fr;
-  background: #e4e4e4;
+  background: #947242;
   border-radius: 30px;
   padding: 13px 8px;
   text-align: center;
@@ -280,7 +283,7 @@ body {
 }
 
 .empty-posts button {
-  background: #17177f;
+  background: #ffaf02;
   color: white;
   border: none;
   border-radius: 25px;
@@ -312,7 +315,7 @@ body {
 
 .action-card > i {
   font-size: 30px;
-  color: #17177f;
+  color: #f38f0d;
 }
 
 .action-card div {

@@ -1,12 +1,4 @@
-marquee{
-    background: green;
-    padding: 10px;
-    position: top;
-    bottom: 0;
-    color: white;
-    font-size: 50px;
-    font-family: bold;
-}
+
 body {
     display: flex;
     flex-direction: column;

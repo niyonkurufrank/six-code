@@ -7,33 +7,33 @@
   <title>Create New Post</title>
   <link rel="stylesheet" href="../CSS/newpost.css" />
 </head>
-<body style="display:flex; align-items:center; justify-content:center; background:gray;">
+<body style="display:flex; align-items:center; justify-content:center; background:black;">
 
-  <div style="background: yellowgreen; border-radius: 30px; padding: 40px;">
-      <h1>Create New Post</h1>
+  <div style="background: #454141; border-radius: 30px; padding: 40px;">
+      <h1 style="color: white;">Create New Post</h1>
 
     <form id="postForm" style="display:flex; flex-direction: column; gap:10px">
-      <label>Post Title</label>
-      <input type="text" id="title" placeholder="name" required>
+      <label style="color: white;">Post Title</label>
+      <input style="padding: 10px; border-radius: 15px; border: none;" type="text" id="title" placeholder="name" required>
 
-      <label>Category</label>
-      <select id="category" required>
+      <label style="color: white;">Category</label>
+      <select style="padding: 10px; border-radius: 15px; border: none;" id="category" required>
         <option value="">Choose category</option>
         <option value="Technology">Technology</option>
         <option value="Education">Education</option>
         <option value="Programming">Programming</option>
       </select>
 
-      <label>Content</label>
-      <textarea id="content" required></textarea>
+      <label style="color: white;">Content</label>
+      <textarea style="padding: 10px; border-radius: 15px; border: none;" id="content" required></textarea>
 
-      <label>Status</label>
-      <select id="status">
+      <label style="color: white;">Status</label>
+      <select style="padding: 10px; border-radius: 15px; border: none;" id="status">
         <option value="Draft">Draft</option>
         <option value="Published">Published</option>
       </select>
 
-      <button type="submit" style="background: yellow; padding: 10px; border-radius: 15px; border: none;">Save Post</button>
+      <button type="submit" style="background: #ff9800; font-size: 15px; font-weight: bolder; padding: 10px; border-radius: 15px; border: none; :hover{ cursor: pointer; background: #ad6b08; }">Save Post</button>
     </form>
   </div>
 
