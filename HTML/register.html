@@ -5,35 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>register page</title>
     <link rel="stylesheet" href="../CSS/login-register.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <div class="auth-container">
         <section class="auth-section" id="register">
-            <p class="page-label">register page</p>
+            <a class="auth-home" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Home</a>
+            <p class="page-label">portfolio account</p>
 
             <div class="auth-background">
             <form class="auth-card register-card" id="registerForm">
 
-                <h3>Sign up</h3>
+                <h3>Create your account</h3>
+                <p class="auth-intro">Register to access the portfolio dashboard.</p>
 
                 <input type="text" id="firstName"
-                placeholder="first name" required>
+                placeholder="First name" autocomplete="given-name" required>
 
                 <input type="text" id="lastName"
-                placeholder="last name" required>
+                placeholder="Last name" autocomplete="family-name" required>
 
                 <div class="input-box">
                 <i class="fa-regular fa-user"></i>
                 <input type="text" id="registerUsername"
-                    placeholder="usernames" required>
+                    placeholder="Username" autocomplete="username" required>
                 </div>
 
                 <div class="input-box">
                 <i class="fa-solid fa-lock"></i>
                 <input type="password" id="registerPassword"
-                    placeholder="password" required>
+                    placeholder="Password (at least 8 characters)" minlength="8" autocomplete="new-password" required>
                 </div>
 
+                <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="confirmPassword"
+                    placeholder="Confirm password" minlength="8" autocomplete="new-password" required>
+                </div>
                 <button type="submit">Sign up</button>
 
                 <p class="switch-text">

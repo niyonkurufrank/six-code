@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NIYONKURU Frank - UI/UX designer and front-end developer in Kigali, Rwanda.">
+  <title>NIYONKURU Frank | UI/UX Designer & Developer</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="../CSS/landingpage.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <a class="brand" href="#home" aria-label="NIYONKURU Frank home">
+      <img src="../images/logo-2.png" alt="NIYONKURU Frank logo">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="./HTML/about.html">About</a>
+      <a href="./HTML/skills.html">Skills</a>
+      <a href="./HTML/blogs.html">Blog</a>
+      <a href="./HTML/filter.html">Filter</a>
+      <a href="./HTML/contact.html">Contact</a>
+      <a href="./HTML/login.html">Login</a>
+      <a href="./HTML/register.html">Register</a>
+      <a href="./HTML/login.html">Dashboard</a>
+    </nav>
+    <a class="header-cta" href="./HTML/contact.html">Hire Me</a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>NIYONKURU <span>Frank</span></h1>
+        <p class="hero-role">UI/UX Designer & Front-end Developer</p>
+        <p class="hero-description">I create thoughtful, accessible digital experiences that combine beautiful design with reliable technology.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Let's work together <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="button button-outline" href="#about">About me</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-ring"></div>
+        <img src="../images/home-photo.png" alt="NIYONKURU Frank">
+        <div class="availability" aria-label="Available for work">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <span class="availability-copy"><strong>Available for work</strong><small>Open to new opportunities</small></span>
+        </div>
+      </div>
+      <div class="service-strip">
+        <article><i class="fa-brands fa-figma"></i><div><h3>UI/UX Design</h3><p>Modern interfaces</p></div></article>
+        <article><i class="fa-solid fa-cart-shopping"></i><div><h3>Shopify</h3><p>E-commerce solutions</p></div></article>
+        <article><i class="fa-solid fa-globe"></i><div><h3>Webflow</h3><p>Fast, flexible websites</p></div></article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-image">
+        <img src="../images/about-img.png" alt="Portrait of NIYONKURU Frank">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About me</p>
+        <h2>Designing solutions that feel <span>effortless.</span></h2>
+        <p>I'm a UI/UX designer and front-end developer based in Kigali, Rwanda. I turn ideas into clear, useful and visually engaging digital products.</p>
+        <p>My approach combines human-centered research, thoughtful interaction design and clean implementation to create experiences people genuinely enjoy using.</p>
+        <div class="about-details">
+          <div><i class="fa-solid fa-location-dot"></i><span><small>Location</small>Kigali, Rwanda</span></div>
+          <div><i class="fa-solid fa-graduation-cap"></i><span><small>Focus</small>UI/UX & Web Development</span></div>
+          <div><i class="fa-solid fa-language"></i><span><small>Languages</small>English & Kinyarwanda</span></div>
+        </div>
+        <a class="button button-primary" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <div><p class="eyebrow">What I use</p><h2>My skills</h2></div>
+        <p>Tools and technologies I use to design, build and improve digital products.</p>
+      </div>
+      <div class="skills-grid">
+        <article><i class="fa-brands fa-figma figma"></i><h3>Figma</h3><p>UI/UX Design</p></article>
+        <article><i class="fa-brands fa-html5 html"></i><h3>HTML</h3><p>Semantic structure</p></article>
+        <article><i class="fa-brands fa-css3-alt css"></i><h3>CSS</h3><p>Responsive styling</p></article>
+        <article><i class="fa-brands fa-js js"></i><h3>JavaScript</h3><p>Interactivity</p></article>
+        <article><i class="fa-brands fa-react react"></i><h3>React</h3><p>Frontend apps</p></article>
+        <article><i class="fa-brands fa-github github"></i><h3>GitHub</h3><p>Version control</p></article>
+        <article><i class="fa-brands fa-linux linux"></i><h3>Linux</h3><p>Development tools</p></article>
+        <article><i class="fa-solid fa-code vscode"></i><h3>VS Code</h3><p>Code editor</p></article>
+      </div>
+    </section>
+
+    <section class="section blog-section" id="blog">
+      <div class="section-heading">
+        <div><p class="eyebrow">Latest thinking</p><h2>My blog</h2></div>
+        <button class="button button-primary" id="openBlogModal" type="button"><i class="fa-solid fa-plus"></i> Add blog</button>
+      </div>
+      <div class="blog-grid" id="blogGrid">
+        <article class="blog-card">
+          <div class="blog-cover cover-one"><i class="fa-solid fa-code"></i></div>
+          <div class="blog-body"><div class="blog-tags"><span>Web Development</span><span>HTML & CSS</span></div><h3>Getting Started with HTML & CSS</h3><p>Learn the essential building blocks behind every great website.</p><div class="blog-meta"><time datetime="2026-05-10">May 10, 2026</time><a href="./blogs.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-cover cover-two"><i class="fa-brands fa-js"></i></div>
+          <div class="blog-body"><div class="blog-tags"><span>JavaScript</span><span>Beginner</span></div><h3>JavaScript Tips for Beginners</h3><p>Small techniques that make your JavaScript clearer and more effective.</p><div class="blog-meta"><time datetime="2026-04-24">April 24, 2026</time><a href="./blogs.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-cover cover-three"><i class="fa-brands fa-figma"></i></div>
+          <div class="blog-body"><div class="blog-tags"><span>UI/UX Design</span><span>Design</span></div><h3>Principles for Better Interfaces</h3><p>Create modern, inclusive experiences through purposeful design decisions.</p><div class="blog-meta"><time datetime="2026-04-08">April 8, 2026</time><a href="./blogs.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+      </div>
+      <form class="subscribe-form" id="subscribeForm">
+        <div class="subscribe-copy"><i class="fa-regular fa-envelope"></i><div><h3>Subscribe to my newsletter</h3><p>Get useful articles and project updates.</p></div></div>
+        <div class="subscribe-controls"><input type="email" name="email" placeholder="Your email address" aria-label="Email address" required><button type="submit">Subscribe</button></div>
+      </form>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's create something <span>great.</span></h2>
+        <p>Have a project, role or idea in mind? I'd love to hear from you.</p>
+        <div class="contact-list">
+          <a href="mailto:frankniyonkuru802@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>Email</small>frankniyonkuru802@gmail.com</span></a>
+          <a href="tel:+250798729508"><i class="fa-solid fa-phone"></i><span><small>Phone & WhatsApp</small>+250 798 729 508</span></a>
+          <div><i class="fa-solid fa-location-dot"></i><span><small>Location</small>Kigali, Rwanda</span></div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Send me a message</h3>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="John Doe" required>
+        <label for="email">Your email</label><input id="email" name="email" type="email" placeholder="john@example.com" required>
+        <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="Project inquiry">
+        <label for="message">Your message</label><textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+        <button class="button button-primary" type="submit">Send message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="./HTML/home.html"><img src="./images/logo-2.png" alt="NIYONKURU Frank logo"></a>
+    <p>Thanks for visiting. I'm always open to new opportunities and collaborations.</p>
+    <p class="copyright">&copy; <span id="year"></span> NIYONKURU Frank</p>
+  </footer>
+
+  <div class="blog-modal" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="blogModalTitle">
+    <div class="modal-content">
+      <div class="modal-header"><div><p class="eyebrow">My blog</p><h2 id="blogModalTitle">Add a blog</h2></div><button type="button" id="closeBlogModal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+      <form id="blogForm">
+        <label for="blogTitle">Blog title</label><input type="text" id="blogTitle" placeholder="Enter blog title" required>
+        <label for="blogCategory">Category</label><select id="blogCategory" required><option value="">Select category</option><option>Web Development</option><option>JavaScript</option><option>UI/UX Design</option><option>Technology</option></select>
+        <label for="blogDescription">Short description</label><textarea id="blogDescription" placeholder="Write a short description..." required></textarea>
+        <label for="blogImage">Cover image (optional)</label><input type="url" id="blogImage" placeholder="https://example.com/image.jpg">
+        <div class="modal-actions"><button type="button" id="cancelBlogModal">Cancel</button><button type="submit" class="button button-primary">Add blog</button></div>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./javascript/addblog.js"></script>
+</body>
+</html>

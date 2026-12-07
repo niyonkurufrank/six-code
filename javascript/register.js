@@ -1,39 +1,42 @@
-const registerForm = document.getElementById("registerForm");
-const loginForm = document.getElementById("loginForm");
+const registerForm = document.querySelector("#registerForm");
+const registerMessage = document.querySelector("#registerMessage");
 
+function readUsers() {
+  try {
+    const users = JSON.parse(localStorage.getItem("users") || "[]");
+    return Array.isArray(users) ? users : [];
+  } catch (error) {
+    console.error("Could not read registered accounts.", error);
+    return [];
+  }
+}
 
-registerForm.addEventListener("submit", function(e) {
-  e.preventDefault();
+registerForm.addEventListener("submit", event => {
+  event.preventDefault();
+  registerMessage.textContent = "";
+  registerMessage.classList.remove("success");
 
-  const firstName = document.getElementById("firstName").value.trim();
-  const lastName = document.getElementById("lastName").value.trim();
-  const username = document.getElementById("registerUsername").value.trim();
-  const password = document.getElementById("registerPassword").value;
+  const firstName = document.querySelector("#firstName").value.trim();
+  const lastName = document.querySelector("#lastName").value.trim();
+  const username = document.querySelector("#registerUsername").value.trim();
+  const password = document.querySelector("#registerPassword").value;
+  const confirmPassword = document.querySelector("#confirmPassword").value;
+  const users = readUsers();
 
-  let users = JSON.parse(localStorage.getItem("users")) || [];
-
-  const existingUser = users.find(user => user.username === username);
-
-  if (existingUser) {
-    document.getElementById("registerMessage").textContent =
-      "Username already exists!";
+  if (password.length < 8) {
+    registerMessage.textContent = "Use a password with at least 8 characters.";
+    return;
+  }
+  if (password !== confirmPassword) {
+    registerMessage.textContent = "The passwords do not match.";
+    return;
+  }
+  if (users.some(user => user.username.toLowerCase() === username.toLowerCase())) {
+    registerMessage.textContent = "That username is already registered.";
     return;
   }
 
-  const newUser = {
-    firstName,
-    lastName,
-    username,
-    password
-  };
-
-  users.push(newUser);
-
+  users.push({ firstName, lastName, username, password });
   localStorage.setItem("users", JSON.stringify(users));
-
-  document.getElementById("registerMessage").style.color = "green";
-  document.getElementById("registerMessage").textContent =
-    "Account created successfully!";
-
-  registerForm.reset();
+  window.location.href = "./login.html?registered=1";
 });

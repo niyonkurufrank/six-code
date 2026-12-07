@@ -1,0 +1,171 @@
+
+.add-blog-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #FF9E02;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-blog-btn:hover {
+    background: #e68c00;
+}
+.blog-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    overflow-y: auto;
+}
+.modal-content {
+    background: #172A43;
+    color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #526782;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    margin: auto;
+}
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.modal-header span {
+    color: #FF9E02;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.modal-header h2 {
+    margin-top: 8px;
+}
+
+.modal-header button {
+    background: #304763;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 20px;
+}
+#blogForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#blogForm label {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#blogForm input,
+#blogForm select,
+#blogForm textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #526782;
+    border-radius: 9px;
+    background: #304763;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+#blogForm input:focus,
+#blogForm select:focus,
+#blogForm textarea:focus {
+    border-color: #FF9E02;
+}
+
+#blogForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#blogForm input::placeholder,
+#blogForm textarea::placeholder {
+    color: #B9C8D8;
+}
+.image-upload {
+    border: 2px dashed #71849C;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.image-upload i {
+    font-size: 30px;
+    color: #FF9E02;
+}
+
+.image-upload h3 {
+    margin: 10px 0 5px;
+}
+
+.image-upload p {
+    color: #B9C8D8;
+    font-size: 13px;
+}
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.modal-buttons button {
+    padding: 11px 18px;
+    border-radius: 9px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.modal-buttons button:first-child {
+    background: transparent;
+    color: white;
+    border: 1px solid #71849C;
+}
+
+.modal-buttons button:last-child {
+    background: #FF9E02;
+    color: white;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    .modal-content {
+        padding: 18px;
+    }
+
+    .modal-buttons {
+        flex-direction: column;
+    }
+
+    .modal-buttons button {
+        width: 100%;
+    }
+}

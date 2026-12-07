@@ -5,27 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>login page</title>
     <link rel="stylesheet" href="../CSS/login-register.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <div class="auth-container">
         <section class="auth-section">
-            <p class="page-label">login page</p>
+            <a class="auth-home" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Home</a>
+            <p class="page-label">portfolio account</p>
 
             <div class="auth-background">
             <form class="auth-card" id="loginForm">
 
-                <h3>Login</h3>
+                <h3>Welcome back</h3>
+                <p class="auth-intro">Sign in to manage your portfolio posts.</p>
 
                 <div class="input-box">
                 <i class="fa-regular fa-user"></i>
                 <input type="text" id="loginUsername"
-                    placeholder="usernames" required>
+                    placeholder="Username" autocomplete="username" required>
                 </div>
 
                 <div class="input-box">
                 <i class="fa-solid fa-lock"></i>
                 <input type="password" id="loginPassword"
-                    placeholder="password" required>
+                    placeholder="Password" autocomplete="current-password" required>
                 </div>
 
                 <div class="remember">
@@ -35,7 +38,7 @@
 
                 <button type="submit">Login</button>
 
-                <a href="#" class="forgot">Forgot Password</a>
+                <a href="./contact.html" class="forgot">Need help? Contact me</a>
 
                 <p class="switch-text">
                 Don't have account?

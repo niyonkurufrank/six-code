@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | NIYONKURU Frank</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/page.css">
+</head>
+<body>
+<header class="subpage-header">
+    <a href="./landingpage.html">
+        <img src="../images/logo-2.png" alt="NIYONKURU Frank">
+    </a>
+    <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./blogs.html">Blog</a>
+        <a href="./filter.html">Filter</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./login.html">Login</a>
+        <a href="./register.html">Register</a>
+        <a href="./dashboard.html">Dashboard</a>
+    </nav>
+</header>
+<main class="subpage">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's work <span>together.</span></h1>
+    <p class="subpage-intro">Tell me about your project, idea or opportunity. I usually reply within one business day.</p>
+    <div class="contact-layout">
+        <div class="cards" style="grid-template-columns:1fr;margin:0">
+            <article class="card">
+                <i class="fa-solid fa-envelope"></i>
+                <h2>Email</h2>
+                <p>frankniyonkuru@gmail.com</p>
+            </article>
+            <article class="card">
+                <i class="fa-solid fa-phone"></i>
+                <h2>Phone & WhatsApp</h2>
+                <p>+250 798 729 508</p>
+            </article>
+            <article class="card">
+                <i class="fa-solid fa-location-dot"></i>
+                <h2>Location</h2>
+                <p>Kigali, Rwanda</p>
+            </article>
+        </div>
+        <form id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" required></textarea>
+
+            <button class="button" type="submit">Send message <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </div>
+    <a class="back-link" href="./landingpage.html">
+        <i class="fa-solid fa-arrow-left"></i> Back to portfolio
+    </a>
+</main>
+
+<footer class="subpage-footer">&copy; <span id="year"></span> NIYONKURU Frank</footer>
+
+<script>
+    document.querySelector("#year").textContent = new Date().getFullYear();
+    document.querySelector("#contactForm").addEventListener("submit", e => {
+        e.preventDefault();
+        alert("Thanks! Your message is ready.");
+        e.target.reset();
+    });
+</script>
+
+</body>
+
+</html>

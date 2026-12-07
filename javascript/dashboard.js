@@ -1,49 +1,80 @@
+function getSignedInUser() {
+    const savedUser = sessionStorage.getItem("loggedInUser") || localStorage.getItem("loggedInUser");
+    if (!savedUser) return null;
+    try {
+        return JSON.parse(savedUser);
+    } catch (error) {
+        console.error("Could not read the signed-in account.", error);
+        return null;
+    }
+}
 
-const postsList = document.querySelector("#postsList");
-const emptyPosts = document.querySelector("#emptyPosts");
+function initializeDashboard(user) {
+    const adminName = document.querySelector("#adminName");
+    adminName.textContent = `${user.firstName} ${user.lastName}`.trim() || user.username;
 
-const posts = JSON.parse(localStorage.getItem("posts")) || [];
-
-function displayPosts() {
-
-    if (posts.length === 0) {
-        emptyPosts.style.display = "block";
-        return;
+    const postsList = document.querySelector("#postsList");
+    const emptyPosts = document.querySelector("#emptyPosts");
+    let posts = [];
+    try {
+        const storedPosts = JSON.parse(localStorage.getItem("posts") || "[]");
+        posts = Array.isArray(storedPosts) ? storedPosts : [];
+    } catch (error) {
+        console.error("Could not read saved posts.", error);
     }
 
-    emptyPosts.style.display = "none";
+    function renderPosts() {
+        const publishedCount = posts.filter(post => post.status === "Published").length;
+        const draftCount = posts.filter(post => post.status === "Draft").length;
+        const categoryCount = new Set(posts.map(post => post.category).filter(Boolean)).size;
 
-    postsList.innerHTML = posts.map(post => `
-        <div class="table-heading">
-            <span>${post.title}</span>
-            <span>${post.category}</span>
-            <span>${post.date}</span>
-            <span>${post.status}</span>
-            <span>
-                <button onclick="deletePost(${post.id})">
-                    Delete
-                </button>
-            </span>
-        </div>
-    `).join("");
+        document.querySelector("#totalPosts").textContent = posts.length;
+        document.querySelector("#publishedPosts").textContent = publishedCount;
+        document.querySelector("#draftPosts").textContent = draftCount;
+        document.querySelector("#totalCategories").textContent = categoryCount;
+        emptyPosts.hidden = posts.length > 0;
+        postsList.replaceChildren();
 
-    document.querySelector("#totalPosts").textContent = posts.length;
+        posts.forEach(post => {
+            const row = document.createElement("div");
+            row.className = "post-row";
+            [post.title, post.category, post.date, post.status].forEach(value => {
+                const cell = document.createElement("span");
+                cell.textContent = value || "";
+                row.append(cell);
+            });
+            const actions = document.createElement("span");
+            const deleteButton = document.createElement("button");
+            deleteButton.type = "button";
+            deleteButton.dataset.postId = post.id;
+            deleteButton.textContent = "Delete";
+            actions.append(deleteButton);
+            row.append(actions);
+            postsList.append(row);
+        });
+    }
 
-    document.querySelector("#publishedPosts").textContent =
-        posts.filter(post => post.status === "Published").length;
+    postsList.addEventListener("click", event => {
+        const button = event.target.closest("button[data-post-id]");
+        if (!button || !window.confirm("Delete this post?")) return;
+        posts = posts.filter(post => String(post.id) !== button.dataset.postId);
+        localStorage.setItem("posts", JSON.stringify(posts));
+        renderPosts();
+    });
 
-    document.querySelector("#draftPosts").textContent =
-        posts.filter(post => post.status === "Draft").length;
+    document.querySelector("#logoutLink").addEventListener("click", event => {
+        event.preventDefault();
+        localStorage.removeItem("loggedInUser");
+        sessionStorage.removeItem("loggedInUser");
+        window.location.href = "./landingpage.html";
+    });
+
+    renderPosts();
 }
 
-function deletePost(id) {
-    if (!confirm("Are you sure you want to delete this post?")) return;
-
-    const updatedPosts = posts.filter(post => post.id !== id);
-
-    localStorage.setItem("posts", JSON.stringify(updatedPosts));
-
-    location.reload();
+const signedInUser = getSignedInUser();
+if (!signedInUser) {
+    window.location.replace("./login.html?next=dashboard");
+} else {
+    initializeDashboard(signedInUser);
 }
-
-displayPosts();
